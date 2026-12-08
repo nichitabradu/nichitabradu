@@ -31,7 +31,7 @@ Risk & Compliance, Digital Operational Resilience
 
 ## 📂 Projects
 
-**[Cleave](https://nichitabradu.github.io/#work): cloud attack-path & remediation platform** · Sep 2026 – present  
+**[Cleave](https://github.com/nichitabradu/cleave): cloud attack-path & remediation platform** · Sep 2026 – present  
 Read-only security platform for AWS, Azure and GCP. Maps attack paths to sensitive data and ranks the single fix that closes the most routes. Fixes ship as Terraform pull requests and only close once a rescan proves them. 0–100 risk scoring and compliance mapping to CIS, NIS2, ISO 27001, SOC 2, GDPR, PCI DSS and HIPAA, with sealed audit evidence and four-eyes risk acceptance.
 
 **[AI voice platform: threat model & defense playbook](https://github.com/nichitabradu/ai-voice-platform-threat-model)** · HoloLogix.AI · Mar – Apr 2026  
