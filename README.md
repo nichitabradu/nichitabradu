@@ -12,7 +12,7 @@ I'm finishing my B.Sc. in Cybersecurity at IU International University Berlin (t
 ## 🔭 What I'm working on
 
 - **Trade Republic**: DORA ICT risk, business continuity testing and post-quantum cryptography readiness
-- **Cleave**: a cloud attack-path and remediation platform for AWS, Azure and GCP
+- **Cloud Attack-Path Remediation Platform**: finds attack paths in AWS, Azure and GCP and ships the best fix as Terraform
 - **Thesis**: a NIS2 readiness index for EU candidate states, applied to Moldova
 
 ---
@@ -31,7 +31,7 @@ Risk & Compliance, Digital Operational Resilience
 
 ## 📂 Projects
 
-**[Cleave](https://github.com/nichitabradu/cleave): cloud attack-path & remediation platform** · Sep 2026 – present  
+**[Cloud Attack-Path Remediation Platform](https://github.com/nichitabradu/cloud-attack-path-remediation-platform)** · Sep 2026 – present  
 Read-only security platform for AWS, Azure and GCP. Maps attack paths to sensitive data and ranks the single fix that closes the most routes. Fixes ship as Terraform pull requests and only close once a rescan proves them. 0–100 risk scoring and compliance mapping to CIS, NIS2, ISO 27001, SOC 2, GDPR, PCI DSS and HIPAA, with sealed audit evidence and four-eyes risk acceptance.
 
 **[AI voice platform: threat model & defense playbook](https://github.com/nichitabradu/ai-voice-platform-threat-model)** · HoloLogix.AI · Mar – Apr 2026  
@@ -42,9 +42,6 @@ Three authorised external assessments, sanitised for public use, plus my methodo
 
 **NIS2 readiness index (B.Sc. thesis, in progress)** · IU International University  
 Composite index coding 21 NIS2 obligations (Art. 20, 21, 23) against national law. Moldova scores 0.792 on legal alignment (EU states 1.000) and 0.427 on the composite, compared with Estonia, Romania and Bulgaria.
-
-**[Cettire order summary](https://github.com/nichitabradu/cettire-summary)**  
-A small Streamlit + pandas tool that replaced a manual spreadsheet task at a previous job.
 
 ---
 
