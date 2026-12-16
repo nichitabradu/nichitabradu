@@ -34,7 +34,7 @@ Risk & Compliance, Digital Operational Resilience
 **[Cloud Attack-Path Remediation Platform](https://github.com/nichitabradu/cloud-attack-path-remediation-platform)** · Sep 2026 – present  
 Read-only security platform for AWS, Azure and GCP. Maps attack paths to sensitive data and ranks the single fix that closes the most routes. Fixes ship as Terraform pull requests and only close once a rescan proves them. 0–100 risk scoring and compliance mapping to CIS, NIS2, ISO 27001, SOC 2, GDPR, PCI DSS and HIPAA, with sealed audit evidence and four-eyes risk acceptance.
 
-**[AI voice platform: threat model & defense playbook](https://github.com/nichitabradu/ai-voice-platform-threat-model)** · Mar – Apr 2026  
+**AI voice platform: threat model & defense playbook** · Mar – Apr 2026  
 Security assessment of a voice AI platform used in healthcare and emergency services: 14 vulnerability classes, the most severe being voice cloning, adversarial audio and ultrasonic injection. CVSS v3.1-scored, mapped to MITRE ATLAS and the OWASP LLM Top 10, with a remediation roadmap and an EU AI Act / GDPR gap analysis.
 
 **[Web application security assessments](https://github.com/nichitabradu/web-security-assessments)** · 2025 – 2026  
